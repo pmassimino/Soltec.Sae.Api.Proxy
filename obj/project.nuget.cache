@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "q61ot0Y5+qUyRtgjt4pPSIPSRjVPMsw9KgNnlpgrsToLgOYbfV8/TFuWxddqGjIMQabcchjqbQ+qveaiSz6gIQ==",
+  "success": true,
+  "projectFilePath": "C:\\Proyectos\\Soltec.Sae.Api.Proxy\\Soltec.Sae.Api.Proxy.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pmass\\.nuget\\packages\\yarp.reverseproxy\\1.1.0\\yarp.reverseproxy.1.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

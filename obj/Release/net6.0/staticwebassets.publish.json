@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "kGH6GQf03R7yhp87kZs93u2aQD+EODABpXIPCmoGsxg=",
+  "Source": "Soltec.Sae.Api.Proxy",
+  "BasePath": "_content/Soltec.Sae.Api.Proxy",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

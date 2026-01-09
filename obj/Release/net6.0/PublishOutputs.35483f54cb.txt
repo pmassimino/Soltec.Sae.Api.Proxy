@@ -1,0 +1,8 @@
+C:\Proyectos\Soltec.Sae.Api.Proxy\obj\Release\net6.0\PubTmp\Out\Soltec.Sae.Api.Proxy.exe
+C:\Proyectos\Soltec.Sae.Api.Proxy\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+C:\Proyectos\Soltec.Sae.Api.Proxy\obj\Release\net6.0\PubTmp\Out\appsettings.json
+C:\Proyectos\Soltec.Sae.Api.Proxy\obj\Release\net6.0\PubTmp\Out\Soltec.Sae.Api.Proxy.dll
+C:\Proyectos\Soltec.Sae.Api.Proxy\obj\Release\net6.0\PubTmp\Out\Soltec.Sae.Api.Proxy.deps.json
+C:\Proyectos\Soltec.Sae.Api.Proxy\obj\Release\net6.0\PubTmp\Out\Soltec.Sae.Api.Proxy.runtimeconfig.json
+C:\Proyectos\Soltec.Sae.Api.Proxy\obj\Release\net6.0\PubTmp\Out\Soltec.Sae.Api.Proxy.pdb
+C:\Proyectos\Soltec.Sae.Api.Proxy\obj\Release\net6.0\PubTmp\Out\Yarp.ReverseProxy.dll

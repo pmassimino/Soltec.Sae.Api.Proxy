@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "CH2CNX5/4uY/lXbILNvUt3Zp9zY/HibmbmOYKQZLKQs=",
+  "Source": "Soltec.Sae.Api.Proxy",
+  "BasePath": "_content/Soltec.Sae.Api.Proxy",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
